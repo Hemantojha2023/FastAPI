@@ -1,0 +1,9 @@
+# FastAPI
+fastapi 
+
+# Web server
+uvicorn
+
+# Data Validation
+pydantic
+
